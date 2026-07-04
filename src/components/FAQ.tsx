@@ -45,7 +45,7 @@ export default function FAQ() {
                   }`}
                 >
                   <div className="overflow-hidden">
-                    <p className="px-5 pb-5 text-sm leading-relaxed text-neutral-400">
+                    <p className="px-5 pb-5 text-sm leading-relaxed text-neutral-500">
                       {f.answer}
                     </p>
                   </div>

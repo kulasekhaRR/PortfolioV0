@@ -50,7 +50,7 @@ export default function ContactPage() {
             <h2 className="text-xl font-semibold text-neutral-900">
               Get in touch
             </h2>
-            <p className="mt-3 text-neutral-400">
+            <p className="mt-3 text-neutral-500">
               Prefer to reach out directly? Use any of the channels below — we&apos;re
               happy to hear from you.
             </p>

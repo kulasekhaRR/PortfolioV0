@@ -24,7 +24,7 @@ export default function BlogPage() {
       <section className="section">
         <div className="container-x">
           {posts.length === 0 ? (
-            <p className="text-center text-neutral-400">
+            <p className="text-center text-neutral-500">
               Posts are coming soon — check back shortly.
             </p>
           ) : (
@@ -47,7 +47,7 @@ export default function BlogPage() {
                   <h2 className="mt-4 text-lg font-semibold text-neutral-900 transition group-hover:text-brand-700">
                     {post.title}
                   </h2>
-                  <p className="mt-2 flex-1 text-sm text-neutral-400">
+                  <p className="mt-2 flex-1 text-sm text-neutral-500">
                     {post.excerpt}
                   </p>
                   <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-700">

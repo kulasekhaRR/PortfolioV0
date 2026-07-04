@@ -22,12 +22,12 @@ export default function ServicesPage() {
 
       <Services showAll />
 
-      <section className="section bg-neutral-50">
+      <section className="section bg-white">
         <div className="container-x">
           <div className="mx-auto max-w-2xl text-center">
             <span className="eyebrow">Versatility</span>
             <h2 className="heading mt-4">Any kind of website or app</h2>
-            <p className="mt-4 text-lg text-neutral-400">
+            <p className="mt-4 text-lg text-neutral-500">
               Whatever you have in mind, we can build it. Here are just some of
               the products we deliver.
             </p>

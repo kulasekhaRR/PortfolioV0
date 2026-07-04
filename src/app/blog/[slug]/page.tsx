@@ -45,7 +45,7 @@ export default async function BlogPostPage({
         <div className="container-x mx-auto max-w-3xl">
           <Link
             href="/blog"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-neutral-400 transition hover:text-brand-700"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-neutral-500 transition hover:text-brand-700"
           >
             <ArrowLeft size={16} /> Back to blog
           </Link>
@@ -69,7 +69,7 @@ export default async function BlogPostPage({
             </div>
           </div>
 
-          <div className="mt-10 space-y-5 text-lg leading-relaxed text-neutral-300">
+          <div className="mt-10 space-y-5 text-lg leading-relaxed text-neutral-600">
             {post.content.map((para, i) => (
               <p key={i}>{para}</p>
             ))}

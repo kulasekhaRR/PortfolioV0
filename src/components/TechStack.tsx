@@ -21,7 +21,7 @@ export default function TechStack() {
                 {group.items.map((item) => (
                   <span
                     key={item}
-                    className="rounded-lg border border-neutral-200 bg-neutral-100 px-3 py-1.5 text-sm text-neutral-200"
+                    className="rounded-lg border border-neutral-200 bg-neutral-100 px-3 py-1.5 text-sm text-neutral-700"
                   >
                     {item}
                   </span>

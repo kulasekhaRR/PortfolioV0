@@ -4,7 +4,7 @@ import Icon from "./Icon";
 
 export default function WhyChooseUs() {
   return (
-    <section id="why-us" className="section bg-neutral-50">
+    <section id="why-us" className="section bg-white">
       <div className="container-x">
         <SectionHeading
           eyebrow="Why choose us"
@@ -20,7 +20,7 @@ export default function WhyChooseUs() {
               </div>
               <div>
                 <h3 className="font-semibold text-neutral-900">{item.title}</h3>
-                <p className="mt-1.5 text-sm text-neutral-400">
+                <p className="mt-1.5 text-sm text-neutral-500">
                   {item.description}
                 </p>
               </div>

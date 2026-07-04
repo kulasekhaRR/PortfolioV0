@@ -20,7 +20,7 @@ export default function Process() {
               <h3 className="mt-2 text-lg font-semibold text-neutral-900">
                 {p.title}
               </h3>
-              <p className="mt-2 text-sm text-neutral-400">{p.description}</p>
+              <p className="mt-2 text-sm text-neutral-500">{p.description}</p>
               {i < process.length - 1 && (
                 <div className="absolute right-4 top-8 hidden text-brand-500/40 lg:block">
                   →

@@ -22,12 +22,12 @@ export default function Services({ showAll = false }: { showAll?: boolean }) {
                 <Icon name={s.icon} />
               </div>
               <h3 className="text-lg font-semibold text-neutral-900">{s.title}</h3>
-              <p className="mt-2 text-sm text-neutral-400">{s.short}</p>
+              <p className="mt-2 text-sm text-neutral-500">{s.short}</p>
               <ul className="mt-4 space-y-1.5">
                 {s.features.map((f) => (
                   <li
                     key={f}
-                    className="flex items-center gap-2 text-sm text-neutral-300"
+                    className="flex items-center gap-2 text-sm text-neutral-600"
                   >
                     <span className="h-1.5 w-1.5 rounded-full bg-brand-400" />
                     {f}

@@ -4,7 +4,7 @@ import { site, websiteTypes } from "@config/site";
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden bg-neutral-50">
+    <section className="relative overflow-hidden bg-white">
       {/* subtle top highlight */}
       <div className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-64 bg-gradient-to-b from-brand-50 to-transparent" />
 

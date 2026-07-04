@@ -39,7 +39,7 @@ export default function AboutPage() {
 
       <section className="section">
         <div className="container-x grid gap-12 lg:grid-cols-2 lg:items-center">
-          <div className="space-y-5 text-neutral-300">
+          <div className="space-y-5 text-neutral-600">
             <h2 className="text-2xl font-bold text-neutral-900">Who we are</h2>
             <p>
               {site.name} is a digital studio that designs, builds and maintains
@@ -71,7 +71,7 @@ export default function AboutPage() {
                 key={s.label}
                 className="flex items-center justify-between rounded-2xl border border-neutral-200 bg-white px-6 py-5"
               >
-                <span className="text-neutral-400">{s.label}</span>
+                <span className="text-neutral-500">{s.label}</span>
                 <span className="text-2xl font-bold text-neutral-900">{s.value}</span>
               </div>
             ))}
@@ -79,7 +79,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="section bg-neutral-50">
+      <section className="section bg-white">
         <div className="container-x">
           <div className="grid gap-5 md:grid-cols-3">
             {values.map((v) => (
@@ -88,7 +88,7 @@ export default function AboutPage() {
                   <v.Icon size={22} />
                 </div>
                 <h3 className="text-lg font-semibold text-neutral-900">{v.title}</h3>
-                <p className="mt-2 text-sm text-neutral-400">{v.text}</p>
+                <p className="mt-2 text-sm text-neutral-500">{v.text}</p>
               </div>
             ))}
           </div>
@@ -108,7 +108,7 @@ export default function AboutPage() {
                 </div>
                 <div>
                   <h3 className="font-semibold text-neutral-900">{item.title}</h3>
-                  <p className="mt-1.5 text-sm text-neutral-400">
+                  <p className="mt-1.5 text-sm text-neutral-500">
                     {item.description}
                   </p>
                 </div>

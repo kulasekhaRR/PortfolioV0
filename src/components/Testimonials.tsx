@@ -9,7 +9,7 @@ export default function Testimonials() {
   // Nothing to show yet — render a tasteful placeholder instead of an empty gap.
   if (!hasTestimonials && !hasClients) {
     return (
-      <section id="testimonials" className="section bg-neutral-50">
+      <section id="testimonials" className="section bg-white">
         <div className="container-x">
           <SectionHeading
             eyebrow="Testimonials"
@@ -22,7 +22,7 @@ export default function Testimonials() {
   }
 
   return (
-    <section id="testimonials" className="section bg-neutral-50">
+    <section id="testimonials" className="section bg-white">
       <div className="container-x">
         <SectionHeading
           eyebrow="Testimonials"
@@ -39,7 +39,7 @@ export default function Testimonials() {
                 </blockquote>
                 <figcaption className="mt-5 text-sm">
                   <span className="font-semibold text-neutral-900">{t.name}</span>
-                  <span className="text-neutral-400">
+                  <span className="text-neutral-500">
                     {" "}
                     — {t.role}, {t.company}
                   </span>
@@ -58,7 +58,7 @@ export default function Testimonials() {
               {clients.map((c) => (
                 <span
                   key={c.name}
-                  className="text-lg font-semibold text-neutral-400"
+                  className="text-lg font-semibold text-neutral-500"
                 >
                   {c.name}
                 </span>
