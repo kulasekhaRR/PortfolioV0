@@ -1,0 +1,64 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowUpRight, CalendarDays } from "lucide-react";
+import { blogPosts, site } from "@config/site";
+import PageHeader from "@/components/PageHeader";
+import { formatDate } from "@/lib/format";
+
+export const metadata: Metadata = {
+  title: "Blog",
+  description: `Insights on web development, design, performance and how we work — from the ${site.name} team.`,
+};
+
+export default function BlogPage() {
+  const posts = [...blogPosts].sort((a, b) => (a.date < b.date ? 1 : -1));
+
+  return (
+    <>
+      <PageHeader
+        eyebrow="Blog"
+        title="Ideas, guides & how we work"
+        subtitle="Practical thoughts on building fast websites, growing online, and the way we approach every project."
+      />
+
+      <section className="section">
+        <div className="container-x">
+          {posts.length === 0 ? (
+            <p className="text-center text-slate-400">
+              Posts are coming soon — check back shortly.
+            </p>
+          ) : (
+            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {posts.map((post) => (
+                <Link
+                  key={post.slug}
+                  href={`/blog/${post.slug}`}
+                  className="card group flex flex-col"
+                >
+                  <div className="flex items-center gap-3 text-xs text-slate-500">
+                    <span className="rounded-full bg-brand-500/10 px-3 py-1 font-semibold text-brand-300">
+                      {post.category}
+                    </span>
+                    <span className="flex items-center gap-1.5">
+                      <CalendarDays size={13} />
+                      {formatDate(post.date)}
+                    </span>
+                  </div>
+                  <h2 className="mt-4 text-lg font-semibold text-white transition group-hover:text-brand-200">
+                    {post.title}
+                  </h2>
+                  <p className="mt-2 flex-1 text-sm text-slate-400">
+                    {post.excerpt}
+                  </p>
+                  <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-300">
+                    Read more <ArrowUpRight size={15} />
+                  </span>
+                </Link>
+              ))}
+            </div>
+          )}
+        </div>
+      </section>
+    </>
+  );
+}
