@@ -1,6 +1,7 @@
 import { Quote } from "lucide-react";
 import { testimonials, clients } from "@config/site";
 import SectionHeading from "./SectionHeading";
+import Reveal from "./Reveal";
 
 export default function Testimonials() {
   const hasTestimonials = testimonials.length > 0;
@@ -32,19 +33,23 @@ export default function Testimonials() {
         {hasTestimonials && (
           <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {testimonials.map((t, i) => (
-              <figure key={i} className="card">
-                <Quote className="text-brand-600" size={26} />
-                <blockquote className="mt-4 text-neutral-700">
-                  “{t.quote}”
-                </blockquote>
-                <figcaption className="mt-5 text-sm">
-                  <span className="font-semibold text-neutral-900">{t.name}</span>
-                  <span className="text-neutral-500">
-                    {" "}
-                    — {t.role}, {t.company}
-                  </span>
-                </figcaption>
-              </figure>
+              <Reveal key={i} delay={Math.min(i, 5) * 70}>
+                <figure className="card h-full">
+                  <Quote className="text-brand-600" size={26} />
+                  <blockquote className="mt-4 text-neutral-700">
+                    “{t.quote}”
+                  </blockquote>
+                  <figcaption className="mt-5 text-sm">
+                    <span className="font-semibold text-neutral-900">
+                      {t.name}
+                    </span>
+                    <span className="text-neutral-500">
+                      {" "}
+                      — {t.role}, {t.company}
+                    </span>
+                  </figcaption>
+                </figure>
+              </Reveal>
             ))}
           </div>
         )}

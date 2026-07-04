@@ -4,6 +4,7 @@ import { ArrowRight, Target, Eye, Heart } from "lucide-react";
 import { site, whyChooseUs } from "@config/site";
 import PageHeader from "@/components/PageHeader";
 import Icon from "@/components/Icon";
+import Reveal from "@/components/Reveal";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -82,14 +83,18 @@ export default function AboutPage() {
       <section className="section bg-white">
         <div className="container-x">
           <div className="grid gap-5 md:grid-cols-3">
-            {values.map((v) => (
-              <div key={v.title} className="card">
-                <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
-                  <v.Icon size={22} />
+            {values.map((v, i) => (
+              <Reveal key={v.title} delay={Math.min(i, 5) * 80}>
+                <div className="card group h-full">
+                  <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100 transition duration-300 group-hover:bg-brand-600 group-hover:text-white group-hover:ring-brand-600">
+                    <v.Icon size={22} />
+                  </div>
+                  <h3 className="text-lg font-semibold text-neutral-900">
+                    {v.title}
+                  </h3>
+                  <p className="mt-2 text-sm text-neutral-500">{v.text}</p>
                 </div>
-                <h3 className="text-lg font-semibold text-neutral-900">{v.title}</h3>
-                <p className="mt-2 text-sm text-neutral-500">{v.text}</p>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -101,18 +106,22 @@ export default function AboutPage() {
             What makes us different
           </h2>
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {whyChooseUs.map((item) => (
-              <div key={item.title} className="card flex gap-4">
-                <div className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100">
-                  <Icon name={item.icon} size={20} />
+            {whyChooseUs.map((item, i) => (
+              <Reveal key={item.title} delay={Math.min(i, 5) * 70}>
+                <div className="card group flex h-full gap-4">
+                  <div className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100 transition duration-300 group-hover:bg-brand-600 group-hover:text-white group-hover:ring-brand-600">
+                    <Icon name={item.icon} size={20} />
+                  </div>
+                  <div>
+                    <h3 className="font-semibold text-neutral-900">
+                      {item.title}
+                    </h3>
+                    <p className="mt-1.5 text-sm text-neutral-500">
+                      {item.description}
+                    </p>
+                  </div>
                 </div>
-                <div>
-                  <h3 className="font-semibold text-neutral-900">{item.title}</h3>
-                  <p className="mt-1.5 text-sm text-neutral-500">
-                    {item.description}
-                  </p>
-                </div>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>

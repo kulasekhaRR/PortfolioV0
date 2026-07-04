@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { site } from "@config/site";
+import Reveal from "./Reveal";
 
 export default function CTA() {
   return (
     <section className="section">
       <div className="container-x">
+        <Reveal y={30}>
         <div className="relative overflow-hidden rounded-3xl bg-neutral-900 px-6 py-16 text-center sm:px-16">
           <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-brand-600/20 blur-3xl" />
           <div className="pointer-events-none absolute -bottom-20 -left-20 h-64 w-64 rounded-full bg-brand-600/10 blur-3xl" />
@@ -34,6 +36,7 @@ export default function CTA() {
             </div>
           </div>
         </div>
+        </Reveal>
       </div>
     </section>
   );
