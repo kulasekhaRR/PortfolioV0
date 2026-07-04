@@ -36,7 +36,7 @@ export default function ServicesPage() {
             {websiteTypes.map((t) => (
               <span
                 key={t}
-                className="rounded-full border border-neutral-200 bg-white px-5 py-2.5 text-sm text-neutral-200"
+                className="rounded-full border border-neutral-200 bg-white px-5 py-2.5 text-sm text-neutral-700"
               >
                 {t}
               </span>

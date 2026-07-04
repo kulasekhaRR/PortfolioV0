@@ -34,7 +34,7 @@ export default function Testimonials() {
             {testimonials.map((t, i) => (
               <figure key={i} className="card">
                 <Quote className="text-brand-600" size={26} />
-                <blockquote className="mt-4 text-neutral-200">
+                <blockquote className="mt-4 text-neutral-700">
                   “{t.quote}”
                 </blockquote>
                 <figcaption className="mt-5 text-sm">
