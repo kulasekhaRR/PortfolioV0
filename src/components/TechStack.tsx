@@ -14,14 +14,14 @@ export default function TechStack() {
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {techStack.map((group) => (
             <div key={group.category} className="card">
-              <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-brand-300">
+              <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-brand-700">
                 {group.category}
               </h3>
               <div className="flex flex-wrap gap-2">
                 {group.items.map((item) => (
                   <span
                     key={item}
-                    className="rounded-lg border border-white/10 bg-ink-800/60 px-3 py-1.5 text-sm text-slate-200"
+                    className="rounded-lg border border-neutral-200 bg-neutral-100 px-3 py-1.5 text-sm text-neutral-200"
                   >
                     {item}
                   </span>

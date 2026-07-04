@@ -9,24 +9,23 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          50: "#eef6ff",
-          100: "#d9ecff",
-          200: "#bcdcff",
-          300: "#8ec5ff",
-          400: "#59a3ff",
-          500: "#337dff",
-          600: "#1a5cf5",
-          700: "#1547e1",
-          800: "#173bb6",
-          900: "#19388f",
-          950: "#142457",
+          50: "#eff5ff",
+          100: "#dbe8fe",
+          200: "#bfd7fe",
+          300: "#93bbfd",
+          400: "#609afa",
+          500: "#3b82f6",
+          600: "#2563eb",
+          700: "#1d4ed8",
+          800: "#1e40af",
+          900: "#1e3a8a",
+          950: "#172554",
         },
-        ink: {
-          950: "#05070f",
-          900: "#0a0e1a",
-          800: "#111726",
-          700: "#1b2438",
-        },
+      },
+      boxShadow: {
+        soft: "0 1px 2px rgba(15,23,42,0.04), 0 8px 24px rgba(15,23,42,0.06)",
+        "soft-lg":
+          "0 2px 4px rgba(15,23,42,0.04), 0 16px 40px rgba(15,23,42,0.10)",
       },
       fontFamily: {
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],

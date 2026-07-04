@@ -22,12 +22,12 @@ export default function ServicesPage() {
 
       <Services showAll />
 
-      <section className="section bg-ink-900/40">
+      <section className="section bg-neutral-50">
         <div className="container-x">
           <div className="mx-auto max-w-2xl text-center">
             <span className="eyebrow">Versatility</span>
             <h2 className="heading mt-4">Any kind of website or app</h2>
-            <p className="mt-4 text-lg text-slate-400">
+            <p className="mt-4 text-lg text-neutral-400">
               Whatever you have in mind, we can build it. Here are just some of
               the products we deliver.
             </p>
@@ -36,7 +36,7 @@ export default function ServicesPage() {
             {websiteTypes.map((t) => (
               <span
                 key={t}
-                className="rounded-full border border-white/10 bg-white/[0.03] px-5 py-2.5 text-sm text-slate-200"
+                className="rounded-full border border-neutral-200 bg-white px-5 py-2.5 text-sm text-neutral-200"
               >
                 {t}
               </span>

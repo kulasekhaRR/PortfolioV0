@@ -13,7 +13,7 @@ export default function SectionHeading({
     <div className={`max-w-2xl ${center ? "mx-auto text-center" : ""}`}>
       {eyebrow && <span className="eyebrow">{eyebrow}</span>}
       <h2 className="heading mt-4">{title}</h2>
-      {subtitle && <p className="mt-4 text-lg text-slate-400">{subtitle}</p>}
+      {subtitle && <p className="mt-4 text-lg text-neutral-500">{subtitle}</p>}
     </div>
   );
 }

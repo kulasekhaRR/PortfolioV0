@@ -23,7 +23,7 @@ export default function FAQ() {
             return (
               <div
                 key={i}
-                className="overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03]"
+                className="overflow-hidden rounded-2xl border border-neutral-200 bg-white"
               >
                 <button
                   type="button"
@@ -31,10 +31,10 @@ export default function FAQ() {
                   className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
                   aria-expanded={isOpen}
                 >
-                  <span className="font-medium text-white">{f.question}</span>
+                  <span className="font-medium text-neutral-900">{f.question}</span>
                   <ChevronDown
                     size={20}
-                    className={`shrink-0 text-brand-300 transition-transform duration-300 ${
+                    className={`shrink-0 text-brand-700 transition-transform duration-300 ${
                       isOpen ? "rotate-180" : ""
                     }`}
                   />
@@ -45,7 +45,7 @@ export default function FAQ() {
                   }`}
                 >
                   <div className="overflow-hidden">
-                    <p className="px-5 pb-5 text-sm leading-relaxed text-slate-400">
+                    <p className="px-5 pb-5 text-sm leading-relaxed text-neutral-400">
                       {f.answer}
                     </p>
                   </div>

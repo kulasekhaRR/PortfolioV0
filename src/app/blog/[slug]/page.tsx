@@ -45,19 +45,19 @@ export default async function BlogPostPage({
         <div className="container-x mx-auto max-w-3xl">
           <Link
             href="/blog"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-400 transition hover:text-brand-300"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-neutral-400 transition hover:text-brand-700"
           >
             <ArrowLeft size={16} /> Back to blog
           </Link>
 
           <div className="mt-8">
-            <span className="rounded-full bg-brand-500/10 px-3 py-1 text-xs font-semibold text-brand-300">
+            <span className="rounded-full bg-brand-50 px-3 py-1 text-xs font-semibold text-brand-700">
               {post.category}
             </span>
-            <h1 className="mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+            <h1 className="mt-4 text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl">
               {post.title}
             </h1>
-            <div className="mt-4 flex flex-wrap items-center gap-4 text-sm text-slate-500">
+            <div className="mt-4 flex flex-wrap items-center gap-4 text-sm text-neutral-500">
               <span className="flex items-center gap-1.5">
                 <CalendarDays size={15} />
                 {formatDate(post.date)}
@@ -69,7 +69,7 @@ export default async function BlogPostPage({
             </div>
           </div>
 
-          <div className="mt-10 space-y-5 text-lg leading-relaxed text-slate-300">
+          <div className="mt-10 space-y-5 text-lg leading-relaxed text-neutral-300">
             {post.content.map((para, i) => (
               <p key={i}>{para}</p>
             ))}

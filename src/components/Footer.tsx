@@ -13,11 +13,11 @@ const socialIcons = [
 export default function Footer() {
   const year = 2026;
   return (
-    <footer className="border-t border-white/10 bg-ink-900/50">
+    <footer className="border-t border-neutral-200 bg-neutral-50">
       <div className="container-x grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
         <div className="space-y-4">
           <Logo />
-          <p className="max-w-xs text-sm text-slate-400">{site.description}</p>
+          <p className="max-w-xs text-sm text-neutral-500">{site.description}</p>
           <div className="flex gap-3">
             {socialIcons.map(({ key, Icon, label }) => {
               const href = site.social[key as keyof typeof site.social];
@@ -29,7 +29,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noreferrer noopener"
                   aria-label={label}
-                  className="grid h-9 w-9 place-items-center rounded-lg border border-white/10 text-slate-300 transition hover:border-brand-500/50 hover:text-white"
+                  className="grid h-9 w-9 place-items-center rounded-lg border border-neutral-300 bg-white text-neutral-500 transition hover:border-brand-400 hover:text-brand-600"
                 >
                   <Icon size={17} />
                 </a>
@@ -39,7 +39,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-white">
+          <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-neutral-900">
             Services
           </h3>
           <ul className="space-y-2.5 text-sm">
@@ -47,7 +47,7 @@ export default function Footer() {
               <li key={s.slug}>
                 <Link
                   href={`/services#${s.slug}`}
-                  className="text-slate-400 transition hover:text-brand-300"
+                  className="text-neutral-500 transition hover:text-brand-600"
                 >
                   {s.title}
                 </Link>
@@ -57,27 +57,27 @@ export default function Footer() {
         </div>
 
         <div>
-          <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-white">
+          <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-neutral-900">
             Company
           </h3>
           <ul className="space-y-2.5 text-sm">
             <li>
-              <Link href="/about" className="text-slate-400 transition hover:text-brand-300">
+              <Link href="/about" className="text-neutral-500 transition hover:text-brand-600">
                 About us
               </Link>
             </li>
             <li>
-              <Link href="/blog" className="text-slate-400 transition hover:text-brand-300">
+              <Link href="/blog" className="text-neutral-500 transition hover:text-brand-600">
                 Blog
               </Link>
             </li>
             <li>
-              <Link href="/contact" className="text-slate-400 transition hover:text-brand-300">
+              <Link href="/contact" className="text-neutral-500 transition hover:text-brand-600">
                 Contact
               </Link>
             </li>
             <li>
-              <Link href="/#faq" className="text-slate-400 transition hover:text-brand-300">
+              <Link href="/#faq" className="text-neutral-500 transition hover:text-brand-600">
                 FAQs
               </Link>
             </li>
@@ -85,38 +85,38 @@ export default function Footer() {
         </div>
 
         <div>
-          <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-white">
+          <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-neutral-900">
             Get in touch
           </h3>
           <ul className="space-y-3 text-sm">
             <li>
               <a
                 href={`mailto:${site.email}`}
-                className="flex items-center gap-2.5 text-slate-400 transition hover:text-brand-300"
+                className="flex items-center gap-2.5 text-neutral-500 transition hover:text-brand-600"
               >
-                <Mail size={16} className="shrink-0 text-brand-400" />
+                <Mail size={16} className="shrink-0 text-brand-600" />
                 {site.email}
               </a>
             </li>
             <li>
               <a
                 href={site.phoneHref}
-                className="flex items-center gap-2.5 text-slate-400 transition hover:text-brand-300"
+                className="flex items-center gap-2.5 text-neutral-500 transition hover:text-brand-600"
               >
-                <Phone size={16} className="shrink-0 text-brand-400" />
+                <Phone size={16} className="shrink-0 text-brand-600" />
                 {site.phone}
               </a>
             </li>
-            <li className="flex items-center gap-2.5 text-slate-400">
-              <MapPin size={16} className="shrink-0 text-brand-400" />
+            <li className="flex items-center gap-2.5 text-neutral-500">
+              <MapPin size={16} className="shrink-0 text-brand-600" />
               {site.location}
             </li>
           </ul>
         </div>
       </div>
 
-      <div className="border-t border-white/10">
-        <div className="container-x flex flex-col items-center justify-between gap-3 py-6 text-sm text-slate-500 sm:flex-row">
+      <div className="border-t border-neutral-200">
+        <div className="container-x flex flex-col items-center justify-between gap-3 py-6 text-sm text-neutral-500 sm:flex-row">
           <p>
             © {year} {site.name}. All rights reserved.
           </p>

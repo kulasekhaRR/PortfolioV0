@@ -24,7 +24,7 @@ export default function BlogPage() {
       <section className="section">
         <div className="container-x">
           {posts.length === 0 ? (
-            <p className="text-center text-slate-400">
+            <p className="text-center text-neutral-400">
               Posts are coming soon — check back shortly.
             </p>
           ) : (
@@ -35,8 +35,8 @@ export default function BlogPage() {
                   href={`/blog/${post.slug}`}
                   className="card group flex flex-col"
                 >
-                  <div className="flex items-center gap-3 text-xs text-slate-500">
-                    <span className="rounded-full bg-brand-500/10 px-3 py-1 font-semibold text-brand-300">
+                  <div className="flex items-center gap-3 text-xs text-neutral-500">
+                    <span className="rounded-full bg-brand-50 px-3 py-1 font-semibold text-brand-700">
                       {post.category}
                     </span>
                     <span className="flex items-center gap-1.5">
@@ -44,13 +44,13 @@ export default function BlogPage() {
                       {formatDate(post.date)}
                     </span>
                   </div>
-                  <h2 className="mt-4 text-lg font-semibold text-white transition group-hover:text-brand-200">
+                  <h2 className="mt-4 text-lg font-semibold text-neutral-900 transition group-hover:text-brand-700">
                     {post.title}
                   </h2>
-                  <p className="mt-2 flex-1 text-sm text-slate-400">
+                  <p className="mt-2 flex-1 text-sm text-neutral-400">
                     {post.excerpt}
                   </p>
-                  <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-300">
+                  <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-700">
                     Read more <ArrowUpRight size={15} />
                   </span>
                 </Link>

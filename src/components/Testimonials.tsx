@@ -9,7 +9,7 @@ export default function Testimonials() {
   // Nothing to show yet — render a tasteful placeholder instead of an empty gap.
   if (!hasTestimonials && !hasClients) {
     return (
-      <section id="testimonials" className="section bg-ink-900/40">
+      <section id="testimonials" className="section bg-neutral-50">
         <div className="container-x">
           <SectionHeading
             eyebrow="Testimonials"
@@ -22,7 +22,7 @@ export default function Testimonials() {
   }
 
   return (
-    <section id="testimonials" className="section bg-ink-900/40">
+    <section id="testimonials" className="section bg-neutral-50">
       <div className="container-x">
         <SectionHeading
           eyebrow="Testimonials"
@@ -33,13 +33,13 @@ export default function Testimonials() {
           <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {testimonials.map((t, i) => (
               <figure key={i} className="card">
-                <Quote className="text-brand-400" size={26} />
-                <blockquote className="mt-4 text-slate-200">
+                <Quote className="text-brand-600" size={26} />
+                <blockquote className="mt-4 text-neutral-200">
                   “{t.quote}”
                 </blockquote>
                 <figcaption className="mt-5 text-sm">
-                  <span className="font-semibold text-white">{t.name}</span>
-                  <span className="text-slate-400">
+                  <span className="font-semibold text-neutral-900">{t.name}</span>
+                  <span className="text-neutral-400">
                     {" "}
                     — {t.role}, {t.company}
                   </span>
@@ -51,14 +51,14 @@ export default function Testimonials() {
 
         {hasClients && (
           <div className="mt-14">
-            <p className="mb-6 text-center text-xs font-semibold uppercase tracking-widest text-slate-500">
+            <p className="mb-6 text-center text-xs font-semibold uppercase tracking-widest text-neutral-500">
               Companies we&apos;ve worked with
             </p>
             <div className="flex flex-wrap items-center justify-center gap-8">
               {clients.map((c) => (
                 <span
                   key={c.name}
-                  className="text-lg font-semibold text-slate-400"
+                  className="text-lg font-semibold text-neutral-400"
                 >
                   {c.name}
                 </span>

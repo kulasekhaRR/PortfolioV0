@@ -103,17 +103,17 @@ export default function ContactForm() {
 
   if (status === "success") {
     return (
-      <div className="flex flex-col items-center justify-center rounded-2xl border border-emerald-500/30 bg-emerald-500/10 p-10 text-center">
-        <CheckCircle2 className="text-emerald-400" size={48} />
-        <h3 className="mt-4 text-xl font-semibold text-white">
+      <div className="flex flex-col items-center justify-center rounded-2xl border border-emerald-200 bg-emerald-50 p-10 text-center">
+        <CheckCircle2 className="text-emerald-600" size={48} />
+        <h3 className="mt-4 text-xl font-semibold text-neutral-900">
           Thanks — we&apos;ve got it!
         </h3>
-        <p className="mt-2 max-w-sm text-slate-300">
+        <p className="mt-2 max-w-sm text-neutral-600">
           Your message is on its way. We&apos;ll get back to you within one
           business day. In the meantime, feel free to email us at{" "}
           <a
             href={`mailto:${site.email}`}
-            className="font-medium text-emerald-300 underline"
+            className="font-medium text-emerald-700 underline"
           >
             {site.email}
           </a>
@@ -131,8 +131,8 @@ export default function ContactForm() {
   }
 
   const inputClass =
-    "w-full rounded-xl border border-white/10 bg-ink-800/60 px-4 py-3 text-sm text-white placeholder:text-slate-500 outline-none transition focus:border-brand-500/60 focus:ring-2 focus:ring-brand-500/20";
-  const labelClass = "mb-1.5 block text-sm font-medium text-slate-300";
+    "w-full rounded-xl border border-neutral-300 bg-white px-4 py-3 text-sm text-neutral-900 placeholder:text-neutral-400 outline-none transition focus:border-neutral-900 focus:ring-2 focus:ring-neutral-900/10";
+  const labelClass = "mb-1.5 block text-sm font-medium text-neutral-700";
 
   return (
     <form onSubmit={handleSubmit} className="space-y-5" noValidate>
@@ -149,7 +149,7 @@ export default function ContactForm() {
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <label htmlFor="name" className={labelClass}>
-            Name <span className="text-brand-400">*</span>
+            Name <span className="text-brand-600">*</span>
           </label>
           <input
             id="name"
@@ -162,7 +162,7 @@ export default function ContactForm() {
         </div>
         <div>
           <label htmlFor="email" className={labelClass}>
-            Email <span className="text-brand-400">*</span>
+            Email <span className="text-brand-600">*</span>
           </label>
           <input
             id="email"
@@ -224,7 +224,7 @@ export default function ContactForm() {
 
       <div>
         <label htmlFor="message" className={labelClass}>
-          Tell us about your project <span className="text-brand-400">*</span>
+          Tell us about your project <span className="text-brand-600">*</span>
         </label>
         <textarea
           id="message"
@@ -237,7 +237,7 @@ export default function ContactForm() {
       </div>
 
       {status === "error" && (
-        <div className="flex items-start gap-2.5 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-200">
+        <div className="flex items-start gap-2.5 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
           <AlertCircle size={18} className="mt-0.5 shrink-0" />
           <span>{errorMsg}</span>
         </div>
@@ -259,7 +259,7 @@ export default function ContactForm() {
         )}
       </button>
 
-      <p className="text-center text-xs text-slate-500">
+      <p className="text-center text-xs text-neutral-500">
         We respect your privacy. Your details are only used to respond to your
         enquiry.
       </p>

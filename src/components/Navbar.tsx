@@ -34,8 +34,8 @@ export default function Navbar() {
     <header
       className={`sticky top-0 z-50 transition-colors duration-300 ${
         scrolled
-          ? "border-b border-white/10 bg-ink-950/80 backdrop-blur-xl"
-          : "border-b border-transparent bg-transparent"
+          ? "border-b border-neutral-200 bg-white/85 backdrop-blur-xl"
+          : "border-b border-transparent bg-white/60 backdrop-blur-sm"
       }`}
     >
       <nav className="container-x flex h-16 items-center justify-between">
@@ -51,8 +51,8 @@ export default function Navbar() {
                 href={l.href}
                 className={`rounded-full px-4 py-2 text-sm font-medium transition ${
                   active
-                    ? "text-white"
-                    : "text-slate-300 hover:text-white"
+                    ? "text-brand-700"
+                    : "text-neutral-600 hover:text-neutral-900"
                 }`}
               >
                 {l.label}
@@ -67,7 +67,7 @@ export default function Navbar() {
         <button
           type="button"
           onClick={() => setOpen((v) => !v)}
-          className="grid h-10 w-10 place-items-center rounded-lg border border-white/10 text-white md:hidden"
+          className="grid h-10 w-10 place-items-center rounded-lg border border-neutral-300 text-neutral-700 md:hidden"
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
         >
@@ -77,7 +77,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       <div
-        className={`overflow-hidden border-t border-white/10 bg-ink-950/95 backdrop-blur-xl transition-[max-height] duration-300 md:hidden ${
+        className={`overflow-hidden border-t border-neutral-200 bg-white/95 backdrop-blur-xl transition-[max-height] duration-300 md:hidden ${
           open ? "max-h-96" : "max-h-0 border-t-0"
         }`}
       >
@@ -86,7 +86,7 @@ export default function Navbar() {
             <Link
               key={l.href}
               href={l.href}
-              className="rounded-lg px-4 py-3 text-base font-medium text-slate-200 hover:bg-white/5 hover:text-white"
+              className="rounded-lg px-4 py-3 text-base font-medium text-neutral-700 hover:bg-neutral-50 hover:text-neutral-900"
             >
               {l.label}
             </Link>
