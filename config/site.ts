@@ -5,11 +5,11 @@
 
 export const site = {
   // ── Brand ────────────────────────────────────────────────────────────────
-  name: "XYZ Solutions", // TODO: your company name
-  shortName: "XYZ", // used in the logo mark
+  name: "Expresso Solutions", // TODO: your company name (placeholder — change later)
+  shortName: "Expresso", // used in the logo mark (shows first 2 letters: "Ex")
   tagline: "We build websites & apps that grow your business",
   description:
-    "XYZ Solutions is a digital studio building fast, modern websites and apps — from design and development to SEO, hosting and ongoing maintenance.",
+    "Expresso Solutions is a digital studio building fast, modern websites and apps — from design and development to SEO, hosting and ongoing maintenance.",
 
   // ── Contact ──────────────────────────────────────────────────────────────
   email: "kulasekharyadav20@gmail.com",
@@ -332,7 +332,7 @@ export const blogPosts: BlogPost[] = [
     readingTime: "4 min read",
     category: "Process",
     content: [
-      "Great software isn't an accident — it's the result of a clear, repeatable process. At XYZ Solutions, every project moves through four phases: Discover, Design, Develop, and Deliver.",
+      "Great software isn't an accident — it's the result of a clear, repeatable process. At Expresso Solutions, every project moves through four phases: Discover, Design, Develop, and Deliver.",
       "In Discover, we sit down with you to understand your business, your audience and what success looks like. This is where we define scope, so there are no surprises later.",
       "In Design, we translate that understanding into wireframes and visual designs. You review and iterate with us until the direction feels right.",
       "In Develop, we bring the designs to life with clean, modern, well-tested code. You get regular previews so you're never in the dark.",

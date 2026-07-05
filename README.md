@@ -1,4 +1,4 @@
-# XYZ Solutions — Company Website
+# Expresso Solutions — Company Website
 
 A fast, modern, fully responsive marketing website for a web/app development studio.
 Built with **Next.js 15 (App Router)**, **TypeScript** and **Tailwind CSS**, and designed to
@@ -83,7 +83,7 @@ Search the file for `TODO` to find the placeholders you should replace with your
 4. Under **Environment Variables**, add:
    - `NEXT_PUBLIC_WEB3FORMS_KEY`
    - `NEXT_PUBLIC_SHEETS_URL` (optional)
-   - `NEXT_PUBLIC_SITE_URL` → your final URL, e.g. `https://xyz-solutions.vercel.app`
+   - `NEXT_PUBLIC_SITE_URL` → your final URL, e.g. `https://expresso-solutions.vercel.app`
 5. Click **Deploy**. Done — every `git push` afterwards auto-deploys.
 
 Because the site is static-first, first paint is near-instant and hosting stays within Vercel's free tier.

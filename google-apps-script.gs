@@ -1,5 +1,5 @@
 /**
- * XYZ Solutions — Contact form → Google Sheet logger
+ * Expresso Solutions — Contact form → Google Sheet logger
  * ---------------------------------------------------
  * This runs on Google's servers for free. It receives form submissions
  * and appends them as a new row in your Google Sheet.
@@ -60,5 +60,5 @@ function doPost(e) {
 
 // Lets you open the /exec URL in a browser to confirm it's live.
 function doGet() {
-  return ContentService.createTextOutput("XYZ Solutions form endpoint is live.");
+  return ContentService.createTextOutput("Expresso Solutions form endpoint is live.");
 }
