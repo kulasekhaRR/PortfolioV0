@@ -1,4 +1,4 @@
-import { process } from "@config/site";
+import { process, content } from "@config/site";
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 
@@ -7,9 +7,9 @@ export default function Process() {
     <section id="process" className="section">
       <div className="container-x">
         <SectionHeading
-          eyebrow="How we work"
-          title="A simple, transparent process"
-          subtitle="Four clear steps that keep your project on time, on budget and stress-free."
+          eyebrow={content.process.eyebrow}
+          title={content.process.title}
+          subtitle={content.process.subtitle}
         />
 
         <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-4">

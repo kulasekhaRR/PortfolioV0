@@ -1,4 +1,4 @@
-import { whyChooseUs } from "@config/site";
+import { whyChooseUs, content } from "@config/site";
 import SectionHeading from "./SectionHeading";
 import Icon from "./Icon";
 import Reveal from "./Reveal";
@@ -8,9 +8,9 @@ export default function WhyChooseUs() {
     <section id="why-us" className="section bg-white">
       <div className="container-x">
         <SectionHeading
-          eyebrow="Why choose us"
-          title="Built to make you look good"
-          subtitle="We treat your project like our own — obsessing over speed, detail and results."
+          eyebrow={content.whyChooseUs.eyebrow}
+          title={content.whyChooseUs.title}
+          subtitle={content.whyChooseUs.subtitle}
         />
 
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

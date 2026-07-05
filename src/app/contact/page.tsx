@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Mail, Phone, MapPin, Clock } from "lucide-react";
-import { site } from "@config/site";
+import { site, content } from "@config/site";
 import PageHeader from "@/components/PageHeader";
 import ContactForm from "@/components/ContactForm";
 
@@ -38,9 +38,9 @@ export default function ContactPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Contact"
-        title="Let's build something together"
-        subtitle="Tell us about your project and we'll reply within one business day with ideas and a clear quote — no obligation."
+        eyebrow={content.contactPage.eyebrow}
+        title={content.contactPage.title}
+        subtitle={content.contactPage.subtitle}
       />
 
       <section className="section">
@@ -48,11 +48,10 @@ export default function ContactPage() {
           {/* Info column */}
           <div className="lg:col-span-2">
             <h2 className="text-xl font-semibold text-neutral-900">
-              Get in touch
+              {content.contactPage.getInTouchTitle}
             </h2>
             <p className="mt-3 text-neutral-500">
-              Prefer to reach out directly? Use any of the channels below — we&apos;re
-              happy to hear from you.
+              {content.contactPage.getInTouchText}
             </p>
 
             <div className="mt-8 space-y-4">

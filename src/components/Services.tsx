@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { services } from "@config/site";
+import { services, content } from "@config/site";
 import SectionHeading from "./SectionHeading";
 import Icon from "./Icon";
 import Reveal from "./Reveal";
@@ -11,9 +11,9 @@ export default function Services({ showAll = false }: { showAll?: boolean }) {
     <section id="services" className="section">
       <div className="container-x">
         <SectionHeading
-          eyebrow="What we do"
-          title="Services that cover the full journey"
-          subtitle="From the first sketch to launch and beyond — everything you need to build and grow online, under one roof."
+          eyebrow={content.services.eyebrow}
+          title={content.services.title}
+          subtitle={content.services.subtitle}
         />
 
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -52,7 +52,7 @@ export default function Services({ showAll = false }: { showAll?: boolean }) {
               href="/services"
               className="group inline-flex items-center gap-1.5 text-sm font-semibold text-brand-700 hover:text-brand-800"
             >
-              View all services
+              {content.services.viewAll}
               <ArrowUpRight
                 size={16}
                 className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"

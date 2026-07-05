@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { site, websiteTypes } from "@config/site";
+import { site, websiteTypes, content } from "@config/site";
 import PageHeader from "@/components/PageHeader";
 import Services from "@/components/Services";
 import Process from "@/components/Process";
@@ -15,9 +15,9 @@ export default function ServicesPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Our services"
-        title="Everything you need to build & grow online"
-        subtitle="One team for design, development, SEO, hosting and maintenance — so you never have to juggle multiple vendors."
+        eyebrow={content.servicesPage.eyebrow}
+        title={content.servicesPage.title}
+        subtitle={content.servicesPage.subtitle}
       />
 
       <Services showAll />
@@ -25,11 +25,14 @@ export default function ServicesPage() {
       <section className="section bg-white">
         <div className="container-x">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">Versatility</span>
-            <h2 className="heading mt-4">Any kind of website or app</h2>
+            <span className="eyebrow">
+              {content.servicesPage.versatilityEyebrow}
+            </span>
+            <h2 className="heading mt-4">
+              {content.servicesPage.versatilityTitle}
+            </h2>
             <p className="mt-4 text-lg text-neutral-500">
-              Whatever you have in mind, we can build it. Here are just some of
-              the products we deliver.
+              {content.servicesPage.versatilitySubtitle}
             </p>
           </div>
           <div className="mx-auto mt-10 flex max-w-4xl flex-wrap justify-center gap-3">

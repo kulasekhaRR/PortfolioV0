@@ -1,5 +1,5 @@
 import { Quote } from "lucide-react";
-import { testimonials, clients } from "@config/site";
+import { testimonials, clients, content } from "@config/site";
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 
@@ -13,9 +13,9 @@ export default function Testimonials() {
       <section id="testimonials" className="section bg-white">
         <div className="container-x">
           <SectionHeading
-            eyebrow="Testimonials"
-            title="Trusted by great teams"
-            subtitle="We're just getting started — your success story could be the first one featured here. Let's build something worth talking about."
+            eyebrow={content.testimonials.eyebrow}
+            title={content.testimonials.emptyTitle}
+            subtitle={content.testimonials.emptySubtitle}
           />
         </div>
       </section>
@@ -26,8 +26,8 @@ export default function Testimonials() {
     <section id="testimonials" className="section bg-white">
       <div className="container-x">
         <SectionHeading
-          eyebrow="Testimonials"
-          title="What our clients say"
+          eyebrow={content.testimonials.eyebrow}
+          title={content.testimonials.filledTitle}
         />
 
         {hasTestimonials && (
@@ -57,7 +57,7 @@ export default function Testimonials() {
         {hasClients && (
           <div className="mt-14">
             <p className="mb-6 text-center text-xs font-semibold uppercase tracking-widest text-neutral-500">
-              Companies we&apos;ve worked with
+              {content.testimonials.clientsLabel}
             </p>
             <div className="flex flex-wrap items-center justify-center gap-8">
               {clients.map((c) => (

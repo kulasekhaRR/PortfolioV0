@@ -2,17 +2,11 @@
 
 import { useState } from "react";
 import { Send, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
-import { site, services } from "@config/site";
+import { site, services, content } from "@config/site";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
-const budgets = [
-  "Not sure yet",
-  "< ₹25,000",
-  "₹25,000 – ₹75,000",
-  "₹75,000 – ₹2,00,000",
-  "₹2,00,000+",
-];
+const budgets = content.contactPage.budgets;
 
 export default function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
@@ -260,8 +254,7 @@ export default function ContactForm() {
       </button>
 
       <p className="text-center text-xs text-neutral-500">
-        We respect your privacy. Your details are only used to respond to your
-        enquiry.
+        {content.contactPage.privacyNote}
       </p>
     </form>
   );

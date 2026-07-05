@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, Sparkles } from "lucide-react";
-import { site, websiteTypes } from "@config/site";
+import { site, websiteTypes, content } from "@config/site";
 
 export default function Hero() {
   return (
@@ -11,21 +11,20 @@ export default function Hero() {
       <div className="container-x pb-16 pt-20 sm:pt-28">
         <div className="mx-auto max-w-3xl text-center">
           <span className="eyebrow animate-fade-up">
-            <Sparkles size={14} /> Digital studio for modern brands
+            <Sparkles size={14} /> {content.hero.badge}
           </span>
 
           <h1 className="mt-6 animate-fade-up text-4xl font-bold leading-[1.1] tracking-tight text-neutral-900 sm:text-6xl">
-            We build <span className="gradient-text">websites &amp; apps</span>{" "}
-            that grow your business
+            {content.hero.titleBefore}
+            <span className="gradient-text">{content.hero.titleHighlight}</span>
+            {content.hero.titleAfter}
           </h1>
 
           <p
             className="mx-auto mt-6 max-w-2xl animate-fade-up text-lg text-neutral-600"
             style={{ animationDelay: "80ms" }}
           >
-            {site.name} designs and develops fast, beautiful, responsive digital
-            products — from landing pages to full web apps — with SEO, hosting
-            and ongoing support baked in.
+            {site.name} {content.hero.subtitle}
           </p>
 
           <div
@@ -33,10 +32,10 @@ export default function Hero() {
             style={{ animationDelay: "160ms" }}
           >
             <Link href="/contact" className="btn-primary w-full sm:w-auto">
-              Start your project <ArrowRight size={18} />
+              {content.hero.primaryCta} <ArrowRight size={18} />
             </Link>
             <Link href="/services" className="btn-ghost w-full sm:w-auto">
-              Explore services
+              {content.hero.secondaryCta}
             </Link>
           </div>
         </div>
@@ -47,7 +46,7 @@ export default function Hero() {
           style={{ animationDelay: "240ms" }}
         >
           <p className="mb-4 text-center text-xs font-semibold uppercase tracking-widest text-neutral-500">
-            We build every kind of website &amp; app
+            {content.hero.typesLabel}
           </p>
           <div className="flex flex-wrap justify-center gap-2.5">
             {websiteTypes.map((t) => (

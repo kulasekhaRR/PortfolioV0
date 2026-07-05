@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, CalendarDays } from "lucide-react";
-import { blogPosts, site } from "@config/site";
+import { blogPosts, site, content } from "@config/site";
 import PageHeader from "@/components/PageHeader";
 import Reveal from "@/components/Reveal";
 import { formatDate } from "@/lib/format";
@@ -17,16 +17,16 @@ export default function BlogPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Blog"
-        title="Ideas, guides & how we work"
-        subtitle="Practical thoughts on building fast websites, growing online, and the way we approach every project."
+        eyebrow={content.blogPage.eyebrow}
+        title={content.blogPage.title}
+        subtitle={content.blogPage.subtitle}
       />
 
       <section className="section">
         <div className="container-x">
           {posts.length === 0 ? (
             <p className="text-center text-neutral-500">
-              Posts are coming soon — check back shortly.
+              {content.blogPage.empty}
             </p>
           ) : (
             <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">

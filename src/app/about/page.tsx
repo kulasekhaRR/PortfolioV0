@@ -1,68 +1,44 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Target, Eye, Heart } from "lucide-react";
-import { site, whyChooseUs } from "@config/site";
+import { ArrowRight } from "lucide-react";
+import { site, whyChooseUs, content } from "@config/site";
 import PageHeader from "@/components/PageHeader";
 import Icon from "@/components/Icon";
 import Reveal from "@/components/Reveal";
+
+// Replaces {name} tokens in config copy with the real company name.
+const withName = (s: string) => s.replaceAll("{name}", site.name);
+
+const about = content.about;
 
 export const metadata: Metadata = {
   title: "About Us",
   description: `Learn about ${site.name} — who we are, what drives us, and why clients trust us with their websites and apps.`,
 };
 
-const values = [
-  {
-    Icon: Target,
-    title: "Our mission",
-    text: "To make high-quality digital products accessible to every business, big or small, through honest work and modern technology.",
-  },
-  {
-    Icon: Eye,
-    title: "Our vision",
-    text: "To be the go-to partner for businesses that want a fast, beautiful online presence that actually drives results.",
-  },
-  {
-    Icon: Heart,
-    title: "Our values",
-    text: "Craftsmanship, transparency, and genuine care for our clients' success in everything we ship.",
-  },
-];
-
 export default function AboutPage() {
   return (
     <>
       <PageHeader
-        eyebrow="About us"
-        title={`We're ${site.name} — your digital partner`}
-        subtitle="A remote-first studio of designers and developers helping businesses build a fast, modern online presence."
+        eyebrow={about.eyebrow}
+        title={withName(about.title)}
+        subtitle={about.subtitle}
       />
 
       <section className="section">
         <div className="container-x grid gap-12 lg:grid-cols-2 lg:items-center">
           <div className="space-y-5 text-neutral-600">
-            <h2 className="text-2xl font-bold text-neutral-900">Who we are</h2>
-            <p>
-              {site.name} is a digital studio that designs, builds and maintains
-              websites and apps for businesses of every size. We combine clean
-              design with modern engineering to ship products that are fast,
-              reliable and easy to grow.
-            </p>
-            <p>
-              Whether you need a simple landing page, an e-commerce store, a
-              SaaS dashboard or a mobile app, we bring the same obsession with
-              quality, performance and detail to every project.
-            </p>
-            <p>
-              We work remotely with clients everywhere, communicate clearly, and
-              treat your goals as our own. No jargon, no surprises — just great
-              work delivered on time.
-            </p>
+            <h2 className="text-2xl font-bold text-neutral-900">
+              {about.whoTitle}
+            </h2>
+            {about.whoParagraphs.map((p, i) => (
+              <p key={i}>{withName(p)}</p>
+            ))}
             <Link
               href="/contact"
               className="btn-primary mt-2 inline-flex w-fit"
             >
-              Work with us <ArrowRight size={18} />
+              {about.workWithUsCta} <ArrowRight size={18} />
             </Link>
           </div>
 
@@ -83,11 +59,11 @@ export default function AboutPage() {
       <section className="section bg-white">
         <div className="container-x">
           <div className="grid gap-5 md:grid-cols-3">
-            {values.map((v, i) => (
+            {about.values.map((v, i) => (
               <Reveal key={v.title} delay={Math.min(i, 5) * 80}>
                 <div className="card group h-full">
                   <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-100 transition duration-300 group-hover:bg-brand-600 group-hover:text-white group-hover:ring-brand-600">
-                    <v.Icon size={22} />
+                    <Icon name={v.icon} size={22} />
                   </div>
                   <h3 className="text-lg font-semibold text-neutral-900">
                     {v.title}
@@ -103,7 +79,7 @@ export default function AboutPage() {
       <section className="section">
         <div className="container-x">
           <h2 className="text-center text-2xl font-bold text-neutral-900">
-            What makes us different
+            {about.differentTitle}
           </h2>
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {whyChooseUs.map((item, i) => (

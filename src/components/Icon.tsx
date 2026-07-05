@@ -10,6 +10,9 @@ import {
   BadgeCheck,
   Clock,
   HeartHandshake,
+  Target,
+  Eye,
+  Heart,
   type LucideIcon,
 } from "lucide-react";
 
@@ -25,6 +28,9 @@ const map: Record<string, LucideIcon> = {
   BadgeCheck,
   Clock,
   HeartHandshake,
+  Target,
+  Eye,
+  Heart,
 };
 
 export default function Icon({

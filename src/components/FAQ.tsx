@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
-import { faqs } from "@config/site";
+import { faqs, content } from "@config/site";
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 
@@ -13,9 +13,9 @@ export default function FAQ() {
     <section id="faq" className="section">
       <div className="container-x">
         <SectionHeading
-          eyebrow="FAQs"
-          title="Questions? We've got answers"
-          subtitle="Can't find what you're looking for? Reach out and we'll happily help."
+          eyebrow={content.faq.eyebrow}
+          title={content.faq.title}
+          subtitle={content.faq.subtitle}
         />
 
         <div className="mx-auto mt-12 max-w-3xl space-y-3">

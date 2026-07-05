@@ -1,4 +1,4 @@
-import { techStack } from "@config/site";
+import { techStack, content } from "@config/site";
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 
@@ -7,9 +7,9 @@ export default function TechStack() {
     <section id="technologies" className="section">
       <div className="container-x">
         <SectionHeading
-          eyebrow="Our toolbox"
-          title="Technologies we work with"
-          subtitle="We pick the right tool for the job from a battle-tested, modern stack — so your product is fast, secure and easy to grow."
+          eyebrow={content.techStack.eyebrow}
+          title={content.techStack.title}
+          subtitle={content.techStack.subtitle}
         />
 
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

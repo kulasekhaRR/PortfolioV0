@@ -12,9 +12,9 @@ export const site = {
     "XYZ Solutions is a digital studio building fast, modern websites and apps — from design and development to SEO, hosting and ongoing maintenance.",
 
   // ── Contact ──────────────────────────────────────────────────────────────
-  email: "kulasekhar@truestate.in",
-  phone: "+91 XXXXX XXXXX", // TODO: your phone
-  phoneHref: "tel:+91XXXXXXXXXX", // TODO: digits only, no spaces
+  email: "kulasekharyadav20@gmail.com",
+  phone: "+91 8520077596", // TODO: your phone
+  phoneHref: "tel:+918520077596", // digits only, no spaces
   location: "India (Remote-first)", // TODO: your city/region
   availability: "Mon – Sat, 10:00 – 19:00 IST",
 
@@ -371,3 +371,149 @@ export const blogPosts: BlogPost[] = [
     ],
   },
 ];
+
+/* ============================================================================
+ * PAGE / SECTION COPY — all the headings & marketing text on the site.
+ * Edit any wording here; components read from this object.
+ * ==========================================================================*/
+export const content = {
+  // ── Home: hero ─────────────────────────────────────────────────────────────
+  hero: {
+    badge: "Digital studio for modern brands",
+    // Headline is split so one part can be highlighted in the accent color:
+    titleBefore: "We build ",
+    titleHighlight: "websites & apps",
+    titleAfter: " that grow your business",
+    subtitle:
+      "designs and develops fast, beautiful, responsive digital products — from landing pages to full web apps — with SEO, hosting and ongoing support baked in.",
+    primaryCta: "Start your project",
+    secondaryCta: "Explore services",
+    typesLabel: "We build every kind of website & app",
+  },
+
+  // ── Home: section headers ────────────────────────────────────────────────
+  services: {
+    eyebrow: "What we do",
+    title: "Services that cover the full journey",
+    subtitle:
+      "From the first sketch to launch and beyond — everything you need to build and grow online, under one roof.",
+    viewAll: "View all services",
+  },
+  whyChooseUs: {
+    eyebrow: "Why choose us",
+    title: "Built to make you look good",
+    subtitle:
+      "We treat your project like our own — obsessing over speed, detail and results.",
+  },
+  techStack: {
+    eyebrow: "Our toolbox",
+    title: "Technologies we work with",
+    subtitle:
+      "We pick the right tool for the job from a battle-tested, modern stack — so your product is fast, secure and easy to grow.",
+  },
+  process: {
+    eyebrow: "How we work",
+    title: "A simple, transparent process",
+    subtitle:
+      "Four clear steps that keep your project on time, on budget and stress-free.",
+  },
+  testimonials: {
+    eyebrow: "Testimonials",
+    // Shown while there are no testimonials/clients yet:
+    emptyTitle: "Trusted by great teams",
+    emptySubtitle:
+      "We're just getting started — your success story could be the first one featured here. Let's build something worth talking about.",
+    // Shown once you add testimonials:
+    filledTitle: "What our clients say",
+    clientsLabel: "Companies we've worked with",
+  },
+  faq: {
+    eyebrow: "FAQs",
+    title: "Questions? We've got answers",
+    subtitle:
+      "Can't find what you're looking for? Reach out and we'll happily help.",
+  },
+  cta: {
+    title: "Ready to build something great?",
+    subtitle:
+      "Tell us about your project and we'll get back to you within one business day with ideas and a clear quote.",
+    primary: "Get a free quote",
+    secondary: "Email us directly",
+  },
+
+  // ── About page ─────────────────────────────────────────────────────────────
+  about: {
+    eyebrow: "About us",
+    // {name} is replaced with site.name automatically.
+    title: "We're {name} — your digital partner",
+    subtitle:
+      "A remote-first studio of designers and developers helping businesses build a fast, modern online presence.",
+    whoTitle: "Who we are",
+    whoParagraphs: [
+      "{name} is a digital studio that designs, builds and maintains websites and apps for businesses of every size. We combine clean design with modern engineering to ship products that are fast, reliable and easy to grow.",
+      "Whether you need a simple landing page, an e-commerce store, a SaaS dashboard or a mobile app, we bring the same obsession with quality, performance and detail to every project.",
+      "We work remotely with clients everywhere, communicate clearly, and treat your goals as our own. No jargon, no surprises — just great work delivered on time.",
+    ],
+    workWithUsCta: "Work with us",
+    values: [
+      {
+        icon: "Target",
+        title: "Our mission",
+        text: "To make high-quality digital products accessible to every business, big or small, through honest work and modern technology.",
+      },
+      {
+        icon: "Eye",
+        title: "Our vision",
+        text: "To be the go-to partner for businesses that want a fast, beautiful online presence that actually drives results.",
+      },
+      {
+        icon: "Heart",
+        title: "Our values",
+        text: "Craftsmanship, transparency, and genuine care for our clients' success in everything we ship.",
+      },
+    ],
+    differentTitle: "What makes us different",
+  },
+
+  // ── Services page ────────────────────────────────────────────────────────
+  servicesPage: {
+    eyebrow: "Our services",
+    title: "Everything you need to build & grow online",
+    subtitle:
+      "One team for design, development, SEO, hosting and maintenance — so you never have to juggle multiple vendors.",
+    versatilityEyebrow: "Versatility",
+    versatilityTitle: "Any kind of website or app",
+    versatilitySubtitle:
+      "Whatever you have in mind, we can build it. Here are just some of the products we deliver.",
+  },
+
+  // ── Blog page ──────────────────────────────────────────────────────────────
+  blogPage: {
+    eyebrow: "Blog",
+    title: "Ideas, guides & how we work",
+    subtitle:
+      "Practical thoughts on building fast websites, growing online, and the way we approach every project.",
+    empty: "Posts are coming soon — check back shortly.",
+  },
+
+  // ── Contact page ─────────────────────────────────────────────────────────
+  contactPage: {
+    eyebrow: "Contact",
+    title: "Let's build something together",
+    subtitle:
+      "Tell us about your project and we'll reply within one business day with ideas and a clear quote — no obligation.",
+    getInTouchTitle: "Get in touch",
+    getInTouchText:
+      "Prefer to reach out directly? Use any of the channels below — we're happy to hear from you.",
+    privacyNote:
+      "We respect your privacy. Your details are only used to respond to your enquiry.",
+    // Budget options shown in the form's dropdown:
+    budgets: [
+      "Not sure yet",
+      "< ₹25,000",
+      "₹25,000 – ₹75,000",
+      "₹75,000 – ₹2,00,000",
+      "₹2,00,000+",
+    ],
+  },
+};
